@@ -2,7 +2,7 @@
 
 ## Before changing anything
 
-Confirm the active path is `/Users/mahak/Documents/Yemi Hair Affordables`, the remote is `MSPixelPulseAgency/mspixelpulse-demo-yemi-hair-affordables`, the branch is `main`, and the canonical deployment is `https://yemi-hair.vercel.app`. Pull latest, inspect `git status` and preserve user changes.
+Confirm the active path is `/Users/mahak/Documents/Yemi Hair Affordables`, the remote is `MSPixelPulseAgency/mspixelpulse-demo-yemi-hair-affordables`, the branch is `main`, and the canonical deployment is `https://salon.mspixelpulse.com`. Pull latest, inspect `git status` and preserve user changes.
 
 ## Decisions to preserve
 

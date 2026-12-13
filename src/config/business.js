@@ -13,7 +13,7 @@ export const businessConfig = {
   supportedCurrencies: ["NGN", "CAD"],
   orderEmailEnabled: import.meta.env.VITE_ENABLE_EMAIL_ORDERS === "true",
   whatsappOrdersEnabled: import.meta.env.VITE_ENABLE_WHATSAPP_ORDERS !== "false",
-  siteUrl: import.meta.env.VITE_SITE_URL || "https://yemi-hair.vercel.app",
+  siteUrl: import.meta.env.VITE_SITE_URL || "https://salon.mspixelpulse.com",
   orderEmailEndpoint: import.meta.env.VITE_ORDER_EMAIL_ENDPOINT || ""
 };
 

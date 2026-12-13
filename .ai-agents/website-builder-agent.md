@@ -6,7 +6,7 @@ Maintain the live React/Vite storefront for **Yemi Hair Affordables**, selected 
 
 ## Confirmed brand system
 
-- Canonical URL: `https://yemi-hair.vercel.app`
+- Canonical URL: `https://salon.mspixelpulse.com` (site is noindex; `yemi-hair.vercel.app` redirects here)
 - Owner-supplied logo source: `public/yemi-hair-logo.png`
 - Cropped transparent header mark: `public/yemi-hair-mark.png`
 - White transparent browser favicon: `public/yemi-hair-favicon.png`

@@ -3,6 +3,20 @@
   "installCommand": "npm install",
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [{ "type": "host", "value": "yemi-hair.vercel.app" }],
+      "destination": "https://salon.mspixelpulse.com/:path*",
+      "permanent": true
+    }
+  ],
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [{ "key": "X-Robots-Tag", "value": "noindex, follow" }]
+    }
+  ],
   "rewrites": [
     { "source": "/((?!assets/|images/|videos/|yemi-hair-logo.png|yemi-hair-mark.png|yemi-hair-favicon.png|robots.txt|sitemap.xml).*)", "destination": "/index.html" }
   ]

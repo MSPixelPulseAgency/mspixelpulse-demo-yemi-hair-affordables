@@ -4,13 +4,13 @@ import Seo from "../components/Seo";
 import ProductCard from "../components/ProductCard";
 import { VideoFeature } from "../components/LoopingVideo";
 import { SectionHeading } from "../components/common";
-import { collections } from "../data/collections";
+import { collections, linkedCollections } from "../data/collections";
 import { products } from "../data/products";
 
 export default function CollectionsPage() {
   const { slug } = useParams();
   if (slug) {
-    const collection = collections.find((item) => item.slug === slug);
+    const collection = [...collections, ...linkedCollections].find((item) => item.slug === slug);
     if (!collection) return <div className="container empty-state page-empty"><h1>Collection not found</h1><Link className="button button--primary" to="/collections">View all collections</Link></div>;
     const matches = products.filter((product) => product.collections.includes(slug)
       || (slug === "lace-wigs" && ["Closure Wigs", "Frontal Wigs"].includes(product.category))

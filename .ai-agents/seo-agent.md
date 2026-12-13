@@ -4,7 +4,8 @@
 
 Yemi Hair Affordables is a live wig and human-hair catalogue selected by Roseline for customers in Nigeria, Canada and selected international locations.
 
-- Canonical production domain: `https://yemi-hair.vercel.app`
+- Canonical production domain: `https://salon.mspixelpulse.com`
+- Search policy: noindex (`X-Robots-Tag` in `vercel.json` + robots meta in `index.html`), `robots.txt` is `Allow: /` with no sitemap, and there is no `sitemap.xml`. Do not re-add a sitemap or `index` directives without the owner's approval.
 - Organization name: Yemi Hair Affordables
 - Production header logo: `/yemi-hair-mark.png`
 - White transparent browser favicon: `/yemi-hair-favicon.png`
@@ -18,7 +19,7 @@ A former long demo-domain alias is retired. Never add legacy Vercel aliases to m
 - Keep one descriptive H1 per page and logical heading hierarchy.
 - Preserve canonical, Open Graph and Twitter metadata.
 - Keep product, organization, FAQ and BlogPosting schema accurate and evidence-based.
-- Update `public/sitemap.xml` whenever product, collection, page or blog routes change.
+- There is no sitemap while the site is noindex.
 - Keep descriptive alt text and useful internal links.
 - Use Nigeria/Canada and product keywords naturally; never keyword-stuff.
 
@@ -32,4 +33,4 @@ Do not add invented street addresses, fake review/satisfaction schema, unsupport
 
 ## Deployment verification
 
-Set `VITE_SITE_URL` to the canonical production domain. After deployment, verify HTTP `200` for `/`, `/shop`, a product path, `/blog`, every blog slug, `/faq`, `/sitemap.xml` and a direct SPA refresh. Confirm generated canonicals use only `https://yemi-hair.vercel.app`.
+Set `VITE_SITE_URL` to the canonical production domain. After deployment, verify HTTP `200` for `/`, `/shop`, a product path, `/blog`, every blog slug, `/faq` and a direct SPA refresh, plus `X-Robots-Tag: noindex, follow` and a 404 for `/sitemap.xml`. Confirm generated canonicals use only `https://salon.mspixelpulse.com`.

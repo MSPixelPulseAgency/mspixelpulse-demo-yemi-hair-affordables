@@ -1,4 +1,2 @@
 User-agent: *
 Allow: /
-
-Sitemap: https://yemi-hair.vercel.app/sitemap.xml

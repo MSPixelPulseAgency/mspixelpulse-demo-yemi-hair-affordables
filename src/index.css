@@ -569,7 +569,7 @@ input:disabled {
 }
 
 .currency--compact select {
-  width: 74px;
+  width: 84px;
   padding: 0 24px 0 12px;
   color: var(--color-text);
 }

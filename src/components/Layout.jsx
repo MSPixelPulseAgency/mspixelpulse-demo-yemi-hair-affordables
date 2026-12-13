@@ -155,7 +155,7 @@ function Header() {
       <header className="site-header">
         <div className="site-header__inner container">
           <div className="header-menu">
-            <button className="menu-trigger" type="button" onClick={() => setMenuOpen(true)} aria-label="Open site menu"><Menu size={20} /><span>Menu</span></button>
+            <button className="menu-trigger" type="button" onClick={() => setMenuOpen(true)} aria-label="Open site menu" aria-haspopup="dialog" aria-expanded={menuOpen}><Menu size={20} /><span>Menu</span></button>
           </div>
           <Brand />
           <nav className="desktop-nav" aria-label="Primary navigation">

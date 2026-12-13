@@ -237,7 +237,8 @@ input:disabled {
 }
 
 .button--primary {
-  background: var(--color-primary);
+  /* Slightly deeper than --color-primary so white button text meets 4.5:1. */
+  background: #c23f77;
   color: white;
   box-shadow: 0 8px 22px rgba(185, 54, 108, .22);
 }
@@ -295,6 +296,7 @@ input:disabled {
 .text-link,
 .link-button {
   display: inline-flex;
+  min-height: 24px;
   align-items: center;
   gap: 7px;
   border: 0;
@@ -567,7 +569,7 @@ input:disabled {
 }
 
 .currency--compact select {
-  width: 74px;
+  width: 84px;
   padding: 0 24px 0 12px;
   color: var(--color-text);
 }
@@ -1020,6 +1022,12 @@ input:disabled {
   font-family: "Outfit", "DM Sans", sans-serif;
   font-size: 1.18rem;
   font-weight: 600;
+}
+
+.product-card h3 a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 24px;
 }
 
 .product-card h3 a:hover {
@@ -3897,7 +3905,7 @@ input:disabled {
   margin-top: clamp(38px, 5vw, 58px);
   padding-top: 24px;
   border-top: 1px solid rgba(255, 255, 255, .12);
-  color: rgba(255, 255, 255, .45);
+  color: rgba(255, 255, 255, .55);
   font-size: .65rem;
 }
 

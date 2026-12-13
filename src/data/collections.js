@@ -8,3 +8,8 @@ export const collections = [
   { slug: "new-arrivals", name: "New Arrivals", description: "Fresh textures and silhouettes added to the edit.", image: "/images/products/fringe-bob-10.webp" },
   { slug: "best-sellers", name: "Featured Favourites", description: "Versatile styles selected for easy, confident wear.", image: "/images/products/body-wave-11.webp" }
 ];
+
+// Collections that have their own page (linked from editorial banners) but are not shown in the collection grids.
+export const linkedCollections = [
+  { slug: "everyday-wigs", name: "Everyday Wigs", description: "Easy-to-wear styles with a polished, low-effort finish.", image: "/images/products/soft-wave-13.webp" }
+];

@@ -6,7 +6,7 @@
 - GitHub: `https://github.com/MSPixelPulseAgency/mspixelpulse-demo-yemi-hair-affordables`
 - Production branch: `main`
 - Vercel project: `yemi-hair`
-- Canonical production URL: `https://yemi-hair.vercel.app`
+- Canonical production URL: `https://salon.mspixelpulse.com` (site is noindex; `yemi-hair.vercel.app` 308-redirects here via `vercel.json`)
 
 Confirm the remote and branch before every change. Never deploy from a nearby empty or unrelated repository, and never touch `Oyemahak/Katrina-Studios`.
 
@@ -47,7 +47,7 @@ Never commit secrets. Unconfirmed contact/social values must remain empty.
 5. Browser-test the desktop navigation, mobile menu, unclipped currency labels, transparent logo/favicon, video controls, quick custom form, short checkout and horizontal overflow.
 6. Commit a small clean change and push `main`.
 7. Deploy production to Vercel.
-8. Assign the canonical `yemi-hair.vercel.app` alias to the new deployment when required.
+8. Confirm `https://yemi-hair.vercel.app/` returns a 308 to `https://salon.mspixelpulse.com/`.
 9. Verify deployment logs, the alias, core routes, blog routes and HTTP `200`.
 
 Do not treat Vercel “Ready” alone as sufficient. Retired legacy aliases must stay removed. Return the GitHub URL, canonical Vercel URL, build status, commit SHA, pages and notable features.

@@ -44,4 +44,4 @@ Local Pexels videos are inspiration footage. Keep the visible disclosure that th
 
 ## SEO and handoff
 
-Maintain one H1, logical headings, natural Nigeria/Canada language, descriptive alt text and meaningful internal links. Update the sitemap when a post is added or removed. Search for stale claims and old domains, then run `npm run check`.
+Maintain one H1, logical headings, natural Nigeria/Canada language, descriptive alt text and meaningful internal links. Search for stale claims and old domains, then run `npm run check`.

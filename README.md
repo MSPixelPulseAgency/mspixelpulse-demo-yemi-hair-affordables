@@ -53,7 +53,7 @@ Vercel SPA rewrites are defined in `vercel.json`, so every route works after a d
 Copy `.env.example` to `.env.local`:
 
 ```env
-VITE_SITE_URL=https://yemi-hair.vercel.app
+VITE_SITE_URL=https://salon.mspixelpulse.com
 VITE_BUSINESS_EMAIL=
 VITE_BUSINESS_PHONE=
 VITE_WHATSAPP_NUMBER=
@@ -136,9 +136,9 @@ Vercel settings:
 - Build Command: `npm run build`
 - Output Directory: `dist`
 - Node.js: 22.x
-- Production URL: `https://yemi-hair.vercel.app`
+- Production URL: `https://salon.mspixelpulse.com`
 
-Keep `VITE_SITE_URL`, `public/robots.txt` and `public/sitemap.xml` aligned with the production URL.
+Search policy: the site is **noindex** (`X-Robots-Tag: noindex, follow` in `vercel.json` plus the robots meta tag in `index.html`), `public/robots.txt` is `Allow: /` with no sitemap, and there is no `sitemap.xml`. Canonicals use `VITE_SITE_URL` (default `https://salon.mspixelpulse.com`). `yemi-hair.vercel.app` 308-redirects to the subdomain. Revisit only when the site launches on its own approved domain.
 
 ## Maintenance
 
@@ -147,8 +147,8 @@ Read all five files in `.ai-agents/` before AI-assisted edits. Preserve the cent
 ## Website and demo management
 
 - **Live Website:** [https://salon.mspixelpulse.com](https://salon.mspixelpulse.com)
-- **Original Vercel URL (fallback):** [https://yemi-hair.vercel.app](https://yemi-hair.vercel.app)
+- **Original Vercel URL:** `https://yemi-hair.vercel.app` (redirects to the subdomain)
 - **MSPixelPulse Projects:** [MSPixelPulse Projects](https://mspixelpulse.com/projects)
 - **Aurelion Demo Library:** [Private Demo Management — Owner Access Required](https://mahakpatel.com/play/ai?view=demo-library)
 
-The category subdomain is the primary public demo link; the original Vercel address stays available as a fallback. The Aurelion link is an owner-only management interface and does not grant access.
+The category subdomain is the only public link; the original Vercel address redirects to it. The Aurelion link is an owner-only management interface and does not grant access.

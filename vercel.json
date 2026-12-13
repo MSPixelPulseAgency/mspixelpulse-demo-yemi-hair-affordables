@@ -5,6 +5,12 @@
   "outputDirectory": "dist",
   "redirects": [
     {
+      "source": "/",
+      "has": [{ "type": "host", "value": "yemi-hair.vercel.app" }],
+      "destination": "https://salon.mspixelpulse.com/",
+      "permanent": true
+    },
+    {
       "source": "/:path*",
       "has": [{ "type": "host", "value": "yemi-hair.vercel.app" }],
       "destination": "https://salon.mspixelpulse.com/:path*",
